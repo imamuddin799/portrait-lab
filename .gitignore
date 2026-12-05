@@ -1,0 +1,15 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# keep personal photos and recordings out of the public repo
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.webp
+*.mp4
+*.webm
+!docs/*.png
